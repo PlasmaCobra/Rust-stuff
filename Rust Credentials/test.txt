@@ -1,0 +1,28 @@
+desafio de hoje [1900 - 1930]
+
+requisitos:
+- WSL
+- CODE
+- RUST
+- PROGRAMA FUNCIONANDO
+
+Conceito:
+
+- LISTA DE CONTATO-PRINT
+- NOME - STR
+- TELEFONE / DIGITOS - FLOAT
+- ID DO CONTATO - INT
+- STATOS DO CADASTRO - BOOL
+- COLOCAR '%' - CHAR
+
+-------------
+
+fn main(){
+    println!("-- Lista de Contatos ---");
+    let nome: &str = "Richard";
+    let telefone: f32 = 987654321.0;
+    let id: i32 = 002;
+    let status: bool = true; //false
+    let token: char = '9';
+    
+    Println!("nome = {}",nome);
