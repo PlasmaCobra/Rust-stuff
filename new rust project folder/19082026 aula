@@ -1,0 +1,51 @@
+std::io;
+
+fn main() {
+    
+    let mut contador:i32= 0;
+    while (contador <3){
+    
+        let mut entrada= String::new();
+        println!("Entre com uma opcao: ");
+        io::stdin().read_line(&mut entrada);
+        let opcao:i32=entrada.trim().parse().unwrap();
+    
+        //let idade = 200;
+        match idade {
+        0..10 => println!("Criança"),
+        11..15 => println!("Adolecente"),
+        16..18 => println!("Jovem Adulto"),
+        19..50 => println!("Adulto"),
+        51..100 => println!("Idoso"),
+        _ => println!("Antedeguemon"),
+    }
+    contador+=1
+    
+}
+//////////////////////////////////////
+fn main() {
+let Ano1 = 2007;
+let Modelo1 = "Sedan";
+let Preco_por_dia1 = 50;
+let kilometros1 = 300;
+
+let Ano2 = 1992;
+let Modelo2 = "Sedan";
+let Preco_por_dia2 = 30;
+let kilometros2 = 200;
+
+println!("Carro 1");
+println!("Ano {}, Modelo {}, Preco_por_dia {}, km {}", Ano1, Modelo1, Preco_por_dia1, kilometros1);
+println!("Carro 2");
+println!("Ano {}, Modelo {}, Preco_por_dia {}, km {}", Ano2, Modelo2, Preco_por_dia2, kilometros2);
+
+    let opcao = 1;
+    let dia=20;
+    if opcao == 1 {
+    let valor1: i32 = Preco_por_dia1 * dia;
+    println!("Saida1 valor_total ={}", valor1);
+    } else if opcao == 2 {
+        println!("Saida2")
+    }
+}
+

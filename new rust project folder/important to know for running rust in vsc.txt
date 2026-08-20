@@ -1,0 +1,15 @@
+"$Home./cargo./env/
+-----
+markdown all in one
+-----
+aluguel de carro exercicio
+ano, modelo, valor, km
+carro selecionado, custo
+valor por dia
+tempo x valor = valor total
+
+carro 1 - carro 2
+ano 1= 2007 ano 2= 1992
+modelo 1= modelo 2
+valor p/dia 1= valor p/dia 2=
+km 1= km 2=
