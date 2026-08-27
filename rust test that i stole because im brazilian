@@ -1,0 +1,95 @@
+use std::io;
+
+fn main() {
+    // Produtos
+    let nome_pao = "pão";
+    let mut estoque_pao = 20;
+    let preco_pao = 5.50;
+    let mut vendas_pao = 0;
+
+    let nome_leite = "leite";
+    let mut estoque_leite = 10;
+    let preco_leite = 4.50;
+    let mut vendas_leite = 0;
+
+    loop {
+        println!("\n=== SISTEMA DE ESTOQUE ===");
+        println!("1 - Consultar produto");
+        println!("2 - Vender produto");
+        println!("3 - Ver vendas");
+        println!("4 - Sair");
+        println!("Escolha uma opção:");
+
+        let mut opcao = String::new();
+        io::stdin()
+            .read_line(&mut opcao)
+            .expect("Erro ao ler entrada");
+
+        let opcao = opcao.trim();
+
+        if opcao == "1" {
+            println!("Digite o nome do produto:");
+
+            let mut produto = String::new();
+            io::stdin()
+                .read_line(&mut produto)
+                .expect("Erro ao ler entrada");
+
+            let produto = produto.trim().to_lowercase();
+
+            if produto == nome_pao {
+                println!("Nome: {}", nome_pao);
+                println!("Preço: R$ {:.2}", preco_pao);
+                println!("Estoque: {}", estoque_pao);
+            } else if produto == nome_leite {
+                println!("Nome: {}", nome_leite);
+                println!("Preço: R$ {:.2}", preco_leite);
+                println!("Estoque: {}", estoque_leite);
+            } else {
+                println!("Produto não encontrado.");
+            }
+        } else if opcao == "2" {
+            println!("Digite o nome do produto:");
+
+            let mut produto = String::new();
+            io::stdin()
+                .read_line(&mut produto)
+                .expect("Erro ao ler entrada");
+
+            let produto = produto.trim().to_lowercase();
+
+            if produto == nome_pao {
+                if estoque_pao > 0 {
+                    estoque_pao -= 1;
+                    vendas_pao += 1;
+
+                    println!("Venda realizada!");
+                    println!("Estoque restante: {}", estoque_pao);
+                } else {
+                    println!("Produto sem estoque.");
+                }
+            } else if produto == nome_leite {
+                if estoque_leite > 0 {
+                    estoque_leite -= 1;
+                    vendas_leite += 1;
+
+                    println!("Venda realizada!");
+                    println!("Estoque restante: {}", estoque_leite);
+                } else {
+                    println!("Produto sem estoque.");
+                }
+            } else {
+                println!("Produto não encontrado.");
+            }
+        } else if opcao == "3" {
+            println!("\n=== VENDAS ===");
+            println!("{}: {} vendas", nome_pao, vendas_pao);
+            println!("{}: {} vendas", nome_leite, vendas_leite);
+        } else if opcao == "4" {
+            println!("Programa encerrado.");
+            break;
+        } else {
+            println!("Opção inválida.");
+        }
+    }
+}
